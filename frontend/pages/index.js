@@ -338,47 +338,6 @@ export default function Home() {
 
       <Separator />
 
-      {/* Try it on any site */}
-      <section className="max-w-6xl mx-auto px-6 py-16">
-        <SectionLabel>Try it on any site</SectionLabel>
-
-        <Card className="mt-8">
-          <CardHeader className="border-b px-5 py-4">
-            <CardTitle>Not just your own site</CardTitle>
-            <CardDescription>Scan any public frontend — no install needed.</CardDescription>
-          </CardHeader>
-          <CardContent className="p-0">
-            {SCAN_TARGETS.map((item, i) => {
-              const Icon = item.icon;
-              return (
-                <div
-                  key={item.label}
-                  className={cn(
-                    "flex items-center justify-between px-5 py-3.5 group hover:bg-muted/40 transition-colors cursor-pointer",
-                    i > 0 && "border-t border-border"
-                  )}
-                >
-                  <div className="flex items-center gap-3">
-                    <div className="size-7 border border-border flex items-center justify-center bg-muted/30 group-hover:bg-background transition-colors">
-                      <Icon weight="regular" className="size-3.5 text-muted-foreground" />
-                    </div>
-                    <div>
-                      <span className="text-sm font-medium block leading-tight">{item.label}</span>
-                      <span className="text-xs text-muted-foreground">{item.desc}</span>
-                    </div>
-                  </div>
-                  <Button variant="outline" size="xs" className="gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
-                    Scan <ArrowUpRight weight="bold" className="size-3" />
-                  </Button>
-                </div>
-              );
-            })}
-          </CardContent>
-        </Card>
-      </section>
-
-      <Separator />
-
       {/* Pricing */}
       <section id="pricing" className="max-w-6xl mx-auto px-6 py-16">
         <SectionLabel>Pricing</SectionLabel>
